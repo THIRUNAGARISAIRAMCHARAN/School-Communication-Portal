@@ -1,0 +1,19 @@
+{
+  "name": "xyz-ai-school-root",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && npm start && cd ../frontend && npm start",
+    "test": "echo \"Tests coming soon\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "dotenv": "^17.4.2",
+    "openai": "^7.4.0"
+  }
+}
